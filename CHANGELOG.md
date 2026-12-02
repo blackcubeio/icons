@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.0] - 2026-12-02
+
+### Changed
+
+- The `blackcube` logo is the new Blackcube mark: three squares, each `<path>` carrying its own colour (`#FF4400`, `#00BBFF`, `#000000`), on the viewBox `0 0 140.35 139`. It no longer follows the text colour.
+- The `blerp` logo is the new Blerp mark, on the viewBox `0 0 339 339`: the check mark and the left strokes take the text colour (`stroke="currentColor"`), the four right strokes take the Tailwind classes `stroke-neutral-*` and their `dark:` variants.
+
+### Removed
+
+- The `blackcube-name` logo.
+- The `bleet` logo.
+
 ## [1.0.0] - 2026-10-25
 
 Initial release.
