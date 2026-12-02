@@ -8,7 +8,7 @@
 |---|---|
 | Namespace | `Blackcube\Icons` |
 | Single class | `Svg` (`src/Svg.php`) |
-| Requires | PHP ^8.2, `yiisoft/html` ^4.2. No Blackcube dependency. |
+| Requires | PHP ^8.2, `yiisoft/html` ^4.3. No Blackcube dependency. |
 | Licenses | code BSD-3-Clause; Heroicons sets MIT (Tailwind Labs) |
 
 ## Rules
