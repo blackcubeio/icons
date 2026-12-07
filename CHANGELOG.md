@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.1] - 2026-12-07
+
+### Changed
+
+- The `blackcube` logo is the final Blackcube mark, on the viewBox `0 0 128 127.98`: seven `<path>`, each carrying its own colour (`#FF4400`, `#00BBFF`, `#181B1E`), the two trails of each coloured shape at an `opacity` of `0.25` and `0.15`.
+
 ## [1.1.0] - 2026-12-02
 
 ### Changed
