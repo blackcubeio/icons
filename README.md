@@ -93,12 +93,17 @@ full license text is in [LICENSE-heroicons.md](LICENSE-heroicons.md).
 
 ## License
 
-The code of this package is released under the BSD-3-Clause License.
+The code of this package and its interface icons
+(`src/resources/customicons/ui`) are released under the BSD-3-Clause License.
 See [LICENSE.md](LICENSE.md).
 
 Copyright (c) 2026 Blackcube - Philippe Gaultier.
 
 The Heroicons sets are MIT, Copyright (c) Tailwind Labs, Inc.
+
+The `blackcube` and `blerp` logos (`src/resources/customicons/logo`) are
+proprietary: neither the BSD-3-Clause License nor the MIT License applies to
+them.
 
 ## Author
 

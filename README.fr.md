@@ -98,12 +98,17 @@ texte complet de la licence est dans
 
 ## Licence
 
-Le code de ce paquet est distribué sous licence BSD-3-Clause.
+Le code de ce paquet et ses icônes d'interface
+(`src/resources/customicons/ui`) sont distribués sous licence BSD-3-Clause.
 Voir [LICENSE.md](LICENSE.md).
 
 Copyright (c) 2026 Blackcube - Philippe Gaultier.
 
 Les jeux Heroicons sont sous licence MIT, Copyright (c) Tailwind Labs, Inc.
+
+Les logos `blackcube` et `blerp` (`src/resources/customicons/logo`) sont
+propriétaires : ni la licence BSD-3-Clause ni la licence MIT ne s'y
+appliquent.
 
 ## Auteur
 
