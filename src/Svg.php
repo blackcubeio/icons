@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -24,7 +24,7 @@ use Yiisoft\Html\Html;
  *   Svg::icon()->ui('custom-icon')->render();
  *   Svg::icon()->logo('brand')->render();
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -90,7 +90,7 @@ class Svg
         ],
     ];
 
-    /** @var array<string, array<string, array<string, string|array<string>>>> */
+    /** @var array<string, array<string, array<string, array<string, string|array<string>>>>> */
     protected static array $loadedIcons = [];
 
     protected ?string $name = null;
@@ -300,18 +300,17 @@ class Svg
      */
     protected function loadIconData(): array
     {
-        if (isset(static::$loadedIcons[$this->size][$this->type]) === false) {
-            $directory = $this->isHeroicon === true ? static::HEROICONS_DIR : static::CUSTOMICONS_DIR;
-
+        $directory = $this->isHeroicon === true ? static::HEROICONS_DIR : static::CUSTOMICONS_DIR;
+        if (isset(static::$loadedIcons[$directory][$this->size][$this->type]) === false) {
             $filePath = static::RESOURCES_DIR . DIRECTORY_SEPARATOR . $directory . DIRECTORY_SEPARATOR . $this->size . DIRECTORY_SEPARATOR . $this->type . '.php';
 
             if (file_exists($filePath) === false) {
                 throw new InvalidArgumentException('Icons file not found: ' . $this->type . '/' . $this->size);
             }
 
-            static::$loadedIcons[$this->size][$this->type] = require $filePath;
+            static::$loadedIcons[$directory][$this->size][$this->type] = require $filePath;
         }
 
-        return static::$loadedIcons[$this->size][$this->type];
+        return static::$loadedIcons[$directory][$this->size][$this->type];
     }
 }
