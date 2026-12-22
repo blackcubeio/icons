@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -17,7 +17,7 @@ use InvalidArgumentException;
 /**
  * Icon rendering: ask for an icon, look at the SVG produced.
  *
- * @copyright 2010-2026 Blackcube - Philippe Gaultier
+ * @copyright 2010-2027 Blackcube - Philippe Gaultier
  * @license https://www.blackcube.io/license
  * @link https://www.blackcube.io
  */
@@ -132,6 +132,23 @@ class SvgCest
         }
 
         $I->assertTrue($thrown, 'rendering without a name must throw an exception');
+    }
+
+    public function familiesAreCachedApart(ModelTester $I): void
+    {
+        $I->wantTo('get the same answer from a custom icon factory whether a Heroicons set is loaded or not');
+
+        Svg::heroicon()->solid('eye')->render();
+        $thrown = false;
+
+        try {
+            Svg::icon()->solid('eye')->render();
+        } catch (InvalidArgumentException $exception) {
+            $thrown = true;
+            $I->assertStringContainsString('Icons file not found: solid/normal', $exception->getMessage());
+        }
+
+        $I->assertTrue($thrown, 'the custom icons have no solid set, even once the Heroicons solid set is loaded');
     }
 
     public function allSetsAreComplete(ModelTester $I): void
