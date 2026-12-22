@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-22
+
+### Changed
+
+- The major version follows the Blackcube 2.0.0 packages.
+
+### Fixed
+
+- The loaded sets are cached per family, size and type: `Svg::icon()->solid('eye')` throws `Icons file not found: solid/normal` every time, even once a Heroicons solid icon has been rendered in the process.
+
 ## [1.1.1] - 2026-12-07
 
 ### Changed
