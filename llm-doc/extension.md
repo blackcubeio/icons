@@ -18,7 +18,7 @@
 
 - Regenerates the 4 files under `src/resources/heroicons/`. Never hand-edit them.
 - Never touches `customicons/`.
-- After an update: report the counts in `tests/Model/SvgCest.php:142-145` (324/324/324/316 in 2.2.0) and in `catalog.md`.
+- After an update: report the counts in `tests/Model/SvgCest.php:159-162` (324/324/324/316 in 2.2.0) and in `catalog.md`.
 
 ## 3. Add a new set (in the package)
 
@@ -30,7 +30,7 @@ The 5 places to change in `Svg.php`:
 4. the size in `$validSizes` of `validateSizeType()` (outline is reserved to normal, `Svg.php:293`);
 5. the file `src/resources/<heroicons|customicons>/<size>/<type>.php`.
 
-- The size name must be unique across both families: the cache is keyed by size and type, without the family (`Svg.php:303`).
+- The size name must be unique across both families: `$outerSvgAttributes` is keyed by `type/size`, without the family (`Svg.php:256-257`); the set cache `$loadedIcons` is keyed by family, size and type (`Svg.php:303-314`).
 - Heroicons set: also add an entry to `$sets` in `bin/update-heroicons`.
 
 ## 4. Extend by inheritance (application side)
