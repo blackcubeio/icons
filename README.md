@@ -97,7 +97,7 @@ The code of this package and its interface icons
 (`src/resources/customicons/ui`) are released under the BSD-3-Clause License.
 See [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2026 Blackcube - Philippe Gaultier.
+Copyright (c) 2027 Blackcube - Philippe Gaultier.
 
 The Heroicons sets are MIT, Copyright (c) Tailwind Labs, Inc.
 

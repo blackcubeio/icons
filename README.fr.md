@@ -102,7 +102,7 @@ Le code de ce paquet et ses icônes d'interface
 (`src/resources/customicons/ui`) sont distribués sous licence BSD-3-Clause.
 Voir [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2026 Blackcube - Philippe Gaultier.
+Copyright (c) 2027 Blackcube - Philippe Gaultier.
 
 Les jeux Heroicons sont sous licence MIT, Copyright (c) Tailwind Labs, Inc.
 
