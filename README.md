@@ -19,8 +19,8 @@ composer require blackcube/icons
 
 ## Requirements
 
-- PHP 8.2
-- yiisoft/html
+- PHP ^8.2
+- yiisoft/html ^4.3
 
 Nothing else: the package has no Blackcube dependency and works on its own.
 

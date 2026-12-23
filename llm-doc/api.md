@@ -2,7 +2,7 @@
 
 ## Lifecycle
 
-An icon is rendered in three steps: factory → set selector (gives the name) → optional setters → `render()`. Every method except `render()` and `__toString()` returns a **clone**: the original object is never modified.
+An icon is rendered in three steps: factory → set selector (gives the name) → optional setters → `render()`. Every selector and setter returns a **clone**: the original object is never modified.
 
 ```php
 use Blackcube\Icons\Svg;
