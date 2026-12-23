@@ -20,8 +20,8 @@ composer require blackcube/icons
 
 ## Prérequis
 
-- PHP 8.2
-- yiisoft/html
+- PHP ^8.2
+- yiisoft/html ^4.3
 
 Rien d'autre : le paquet n'a aucune dépendance Blackcube et s'utilise seul.
 

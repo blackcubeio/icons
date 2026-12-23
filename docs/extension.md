@@ -134,7 +134,7 @@ the new set sizes.
 
 ## Adding a new set to the package
 
-A new set needs five changes in `src/Svg.php` and one new file:
+A new set needs four changes in `src/Svg.php` and one new file:
 
 1. a `SIZE_<X>` constant;
 2. an entry `'<type>/<size>'` in `$outerSvgAttributes`, with the base attributes of the set;
